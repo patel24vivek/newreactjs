@@ -4,12 +4,17 @@ import Footer from './Component/Comon/Footer/Footer'
 import Home from './Component/Home/Home'
 import ScrollToTop from "react-scroll-to-top";
 import { BiUpArrowAlt } from 'react-icons/bi';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import Blog from './Component/blog/Blog';
+import Categories from './Component/Home/Categories';
+
 
 
 const App = () => {
   return (
     <>
-      <ScrollToTop 
+    <BrowserRouter>
+     <ScrollToTop 
         smooth 
         component={<BiUpArrowAlt size={30}/>}
         
@@ -20,17 +25,28 @@ const App = () => {
           display :"flex",
           alignItems :"center",
           padding :"10px",
-          marginBottom :"160px",
-          marginRight : "110px",
+          marginBottom :"50px",
+          marginRight : "30px",
           borderRadius :"100%",
           
           
-         }}
-         
+         }}   
       />
-      <Header/>
-      <Home/>
-      <Footer/>
+    <Header/>
+    <Routes>
+      <Route path='/' element= {<Home/>}/>
+      <Route path='/blog' element= {<Blog/>}/>
+      <Route path='/categories' element= {<Categories/>}/>
+
+      </Routes>   
+       <Footer/>
+    </BrowserRouter>
+    
+     
+      
+      
+     
+     
     </>
   )
 }
