@@ -15,7 +15,10 @@
        height: 453px;
        background-color: whitesmoke;
        border-radius: 20px;       
-        .head{       
+        .head{  
+          .li{
+            text-decoration: none;
+          }     
           button{
             margin-top: 20px;
             display: flex;
@@ -27,6 +30,7 @@
             background-color: transparent;
             border-radius: 25px;
            border: rgb(97, 96, 96) solid;
+           
           }
         }
        

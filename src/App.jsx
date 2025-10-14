@@ -7,6 +7,7 @@ import { BiUpArrowAlt } from 'react-icons/bi';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Blog from './Component/blog/Blog';
 import Categories from './Component/Home/Categories';
+import Product from './Component/product/product';
 
 
 
@@ -37,6 +38,7 @@ const App = () => {
       <Route path='/' element= {<Home/>}/>
       <Route path='/blog' element= {<Blog/>}/>
       <Route path='/categories' element= {<Categories/>}/>
+      <Route path='/category/:id' element={<Product/>}/>
 
       </Routes>   
        <Footer/>
