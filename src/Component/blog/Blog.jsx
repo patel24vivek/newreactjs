@@ -1,7 +1,7 @@
 import React from 'react'
 import Picture from './images/Picture.svg';
 import BlogData from "./Blogdata.jsx"
-import '../blog/blog.scss'
+import '../blog/Blog.scss'
 import { CgArrowLongRight } from 'react-icons/cg';
 
 const Blog = () => {
