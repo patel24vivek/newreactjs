@@ -22,12 +22,12 @@ const CategoriesData = [
     id: '2',
     title: 'Accessories',
     image: './Nightstand -10 1 (1).svg',
-    products: [
-      { productId: '1-101', name: 'Sofa Set', price: 500, image: '/images/sofa.png' },
-      { productId: '1-102', name: 'Coffee Table', price: 150, image: '/images/coffee_table.png' },
-      { productId: '1-103', name: 'TV Stand', price: 200, image: '/images/tv_stand.png' },
-      { productId: '1-104', name: 'Bookshelf', price: 120, image: '/images/bookshelf.png' },
-      { productId: '1-105', name: 'Armchair', price: 250, image: '/images/armchair.png' },
+   products: [
+      { productId: '1-101', name: 'Sofa Set', price: 500, image: sofa },
+      { productId: '1-102', name: 'Coffee Table', price: 150, image: coffee_table },
+      { productId: '1-103', name: 'TV Stand', price: 200, image: tv_stand },
+      { productId: '1-104', name: 'Bookshelf', price: 120, image: bookshelf },
+      { productId: '1-105', name: 'Armchair', price: 250, image: armchair },
     ]
   },
   {
@@ -35,11 +35,11 @@ const CategoriesData = [
     title: 'Kitchen',
     image: './Nightstand -10 1.svg',
     products: [
-       { productId: '1-101', name: 'Sofa Set', price: 500, image: '/images/sofa.png' },
-      { productId: '1-102', name: 'Coffee Table', price: 150, image: '/images/coffee_table.png' },
-      { productId: '1-103', name: 'TV Stand', price: 200, image: '/images/tv_stand.png' },
-      { productId: '1-104', name: 'Bookshelf', price: 120, image: '/images/bookshelf.png' },
-      { productId: '1-105', name: 'Armchair', price: 250, image: '/images/armchair.png' },
+      { productId: '1-101', name: 'Sofa Set', price: 500, image: sofa },
+      { productId: '1-102', name: 'Coffee Table', price: 150, image: coffee_table },
+      { productId: '1-103', name: 'TV Stand', price: 200, image: tv_stand },
+      { productId: '1-104', name: 'Bookshelf', price: 120, image: bookshelf },
+      { productId: '1-105', name: 'Armchair', price: 250, image: armchair },
     ]
   },
   {
@@ -47,11 +47,11 @@ const CategoriesData = [
     title: 'Bedroom',
     image: './table.svg',
     products: [
-       { productId: '1-101', name: 'Sofa Set', price: 500, image: '/images/sofa.png' },
-      { productId: '1-102', name: 'Coffee Table', price: 150, image: '/images/coffee_table.png' },
-      { productId: '1-103', name: 'TV Stand', price: 200, image: '/images/tv_stand.png' },
-      { productId: '1-104', name: 'Bookshelf', price: 120, image: '/images/bookshelf.png' },
-      { productId: '1-105', name: 'Armchair', price: 250, image: '/images/armchair.png' },
+      { productId: '1-101', name: 'Sofa Set', price: 500, image: sofa },
+      { productId: '1-102', name: 'Coffee Table', price: 150, image: coffee_table },
+      { productId: '1-103', name: 'TV Stand', price: 200, image: tv_stand },
+      { productId: '1-104', name: 'Bookshelf', price: 120, image: bookshelf },
+      { productId: '1-105', name: 'Armchair', price: 250, image: armchair },
     ]
   }
 ]
