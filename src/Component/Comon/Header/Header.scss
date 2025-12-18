@@ -1,6 +1,11 @@
 .main-header{
+    @media  (max-width: 768px) {
+        display: none;
+    }
 display: flex;
-padding: 10px 20px;
+max-width: 85%;
+margin: auto;
+padding: 1.5rem;
 justify-content: space-between;
 opacity: 1;
 align-items: center;
@@ -12,25 +17,28 @@ align-items: center;
         font-size: 30px;
       
     }
-
-    
    }
    .mid{
         display: flex;
-        gap: 20px;
-        a{
-            font-size: 20px;
+        gap: 40px;
+        h3{
+            font-size: 1.5rem;
             text-decoration: none; 
-            color: black;
-                
+            color: black;  
         }
+        @media  (max-width: 768px) {
+            display: none;
+        }
+
     }
     .right{
-        display: flex;
-       
+         @media  (max-width: 768px) {
+            display: none;
+        }
+        display: flex; 
         gap: 20px;
         align-items: center;
-       .cart{
+       .cart{  
         span{position: absolute;
             right: 3px;
             display: flex;
@@ -43,7 +51,9 @@ align-items: center;
             width: 18px;
             border-radius: 100%;
             margin-top: -45px;
-
+            @media  (max-width: 768px) {
+            display: none;
+        }
         }
         margin-top: 10px;
         display: flex;
@@ -55,6 +65,9 @@ align-items: center;
         height: 44px;
         width: 44px;
         border-radius: 50%;
+        @media  (max-width: 768px) {
+            display: none;
+        }
        }
 
        button{
@@ -73,6 +86,10 @@ align-items: center;
        border: none;
        color: white;
        font-size: 18px;
+
+       @media  (max-width: 768px) {
+        display: none;
+       }
        } 
     }
 }

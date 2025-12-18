@@ -1,15 +1,16 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import Home from './Component/Home/Home'
-import Header from './Component/Comon/Header/Header'
 import App from './App'
-import ProductList from './Component/api'
+// import ProductList from './Component/api'
+// import Vivekk from '../newreactjs/.idea/prac/Vivekk'
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
  <App/>
- <ProductList/>
+{/* <Vivekk/> */}
+{/* <ProductList/>  */}
+
   </StrictMode>,
 )
