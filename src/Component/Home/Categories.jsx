@@ -1,6 +1,6 @@
 import React from 'react'
 import CategoriesData from './CategoriesData'
-import "./categories.scss"
+import "./Categories.scss"
 import { FaArrowRightLong } from 'react-icons/fa6'
 import { Link } from 'react-router-dom'
 
