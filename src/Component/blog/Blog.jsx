@@ -1,5 +1,5 @@
 import React from 'react'
-import Picture from '../../assets/picture.svg';
+import Picture from './images/Picture.svg';
 import BlogData from "./Blogdata.jsx"
 import '../blog/blog.scss'
 import { CgArrowLongRight } from 'react-icons/cg';
