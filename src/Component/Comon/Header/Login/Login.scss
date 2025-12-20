@@ -1,128 +1,206 @@
-.login-main{
-    background-color:rgba(0, 0, 0, 0.06);
-    height: 100vh;
+.login-main {
+  background-color: rgba(0, 0, 0, 0.06);
+  height: 100vh;
+  width: 100%;
+  z-index: 99;
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+
+  .login-drawer {
+    background-color: white;
     width: 100%;
-    z-index: 99;
-    position: fixed;
+    height: 100%;
+    z-index: 999;
+    position: absolute;
+    right: 0;
     top: 0;
-    left: 0;
-
-    .login-drawer{
-        background-color: white;
-        max-width: 720px;
-        width: 100%;
-        height: 100%;
-        z-index: 999;
-        position: absolute;
-        right: 0;
-        top: 0;
-        animation: op 0.3s;
-        .topline{
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 45px;
-            span{
-                font-family: Inter;
-                font-weight: 600;
-                font-style: Semi Bold;
-                font-size: 20px;
-                line-height: 100%;
-                letter-spacing: 0%;
-                text-align: center;
-
-            }
-             .closebtn{
-                position: absolute;
-                left: 25px;     
-                height: 35px;
-                width: 35px;
-          background-color: #F8F7FB;
-          font-size: 32px;
-        border: none;
-        border-radius: 100%;
-        transform: rotate(45deg);
-        transition: all 0.1s;
-        
-        &:hover{
-            transform: rotate(90deg);
-        }
-      }              
-        }
-         img{
-            width: 227px;
-            height: 227px;
-            margin-top: 10px;
-            margin-left: 246.5px;
-                }
-
-    }
-       .inputs{
+    animation: slideIn 0.3s ease-out;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
-    width: 353px;
-    height: auto;
-    margin-left: 210px;
-    .welcome{
-       
-        font-family: Inter;
-        font-weight: 500;
-        font-style: Medium;
-        font-size: 23px;
-        line-height: 100%;
-        letter-spacing: 0%;
-        padding: 25px 0px;
-          
-     }
-     input{
-        background-color: whitesmoke;
-        border: solid rgb(188, 183, 183) 1px;
-        margin-top: 20px;
-        height: 40px;
-        border-radius: 40px;
-        width: 280px;
-        padding-left: 25px;
-        &:focus{
+    max-width: 720px;
+
+    @media (max-width: 768px) {
+      max-width: 90%;
+    }
+
+    @media (max-width: 480px) {
+      max-width: 100%;
+    }
+
+    .topline {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: clamp(30px, 5vw, 45px);
+      padding: 0 20px;
+
+      span {
+        font-weight: 600;
+        font-size: clamp(16px, 4vw, 20px);
+      }
+
+      .closebtn {
+        position: absolute;
+        left: clamp(15px, 3vw, 25px);
+        width: clamp(30px, 6vw, 35px);
+        height: clamp(30px, 6vw, 35px);
+        background-color: #F8F7FB;
+        font-size: clamp(24px, 5vw, 32px);
+        border: none;
+        border-radius: 50%;
+        transform: rotate(45deg);
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover {
+          transform: rotate(90deg);
+          background-color: #e8e6f0;
+        }
+      }
+    }
+
+    img {
+      width: clamp(150px, 30vw, 227px);
+      height: clamp(150px, 30vw, 227px);
+      margin: clamp(8px, 2vw, 10px) auto 0;
+      object-fit: contain;
+      padding: 0 20px;
+    }
+  }
+
+  .inputs {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 353px;
+    margin: clamp(20px, 3vw, 30px) auto 0;
+    padding: 0 20px;
+
+    .welcome {
+      font-weight: 500;
+      font-size: clamp(18px, 4vw, 23px);
+      padding: clamp(15px, 3vw, 25px) 0;
+      margin: 0;
+    }
+
+    input {
+      background-color: whitesmoke;
+      border: 1px solid rgb(188, 183, 183);
+      border-radius: 40px;
+      height: clamp(36px, 8vw, 40px);
+      margin-top: clamp(12px, 2vw, 20px);
+      padding: 0 clamp(15px, 3vw, 25px);
+      font-size: clamp(13px, 2vw, 15px);
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+
+      &:focus {
         outline: none;
         border: 2px solid #a3a3ff;
         box-shadow: 0 0 0 2px #c4c4fb;
-        }
-     }
-     a{
-        color: #6060ec;
-        text-decoration: none;
-        margin-left: 190px;
-        padding: 10px 0px;
-     }
-     button{
-        background-color:#7C71DF;
-        color: white;
-        font-weight: 400;
-        font-size: 15px;
-        width: 300px;
-        margin-top: 20px;
-        height: 40px;
-        border-radius: 30px;
-        border: none;
-     }
-
- }
- .register{
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;
-    width: 100%;
-    a{
-    text-decoration: none;
-    color:#6060ec ;
-    margin-left: 10px;
+        background-color: white;
+      }
     }
- }
-}
-   
 
-@keyframes op{
-    0%{width:0}
-    100%{width: 720px}
+    a {
+      color: #6060ec;
+      text-decoration: none;
+      padding: clamp(8px, 1vw, 10px) 0;
+      font-size: clamp(12px, 2vw, 14px);
+      align-self: flex-end;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: #4a4ac4;
+        text-decoration: underline;
+      }
+    }
+
+    button {
+      background-color: #7C71DF;
+      color: white;
+      font-weight: 500;
+      width: 100%;
+      max-width: 300px;
+      height: clamp(36px, 8vw, 40px);
+      margin-top: clamp(15px, 2vw, 20px);
+      font-size: clamp(13px, 2vw, 15px);
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      align-self: center;
+
+      &:hover {
+        background-color: #6b63c8;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(124, 113, 223, 0.4);
+      }
+
+      @media (max-width: 480px) {
+        max-width: 100%;
+      }
+    }
+  }
+
+  .register {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: clamp(15px, 2vw, 20px);
+    padding: clamp(15px, 2vw, 20px);
+    width: 100%;
+    font-size: clamp(13px, 2vw, 14px);
+
+    a {
+      color: #6060ec;
+      text-decoration: none;
+      margin-left: clamp(5px, 1vw, 10px);
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: #4a4ac4;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+@keyframes slideIn {
+  from {
+    width: 0;
+  }
+  to {
+    width: 720px;
+  }
+}
+
+@media (max-width: 768px) {
+  @keyframes slideIn {
+    from {
+      width: 0;
+    }
+    to {
+      width: 90%;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  @keyframes slideIn {
+    from {
+      width: 0;
+    }
+    to {
+      width: 100%;
+    }
+  }
 }
